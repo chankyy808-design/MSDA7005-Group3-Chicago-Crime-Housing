@@ -1,0 +1,80 @@
+model,metric,value,term,community_area,community_name,year,sales_count
+M1,r_squared,0.2624606273325327,,,,,
+M1,adjusted_r_squared,0.2600184439793293,,,,,
+M1,residual_rmse_log_price,0.6540502359982191,,,,,
+M1,koenker_bp_lm,0.010626559315458195,,,,,
+M1,koenker_bp_p_screening,0.9178953478337741,,,,,
+M1,max_abs_studentized_internal_residual,3.4398482697165256,,,,,
+M1,cooks_4_over_n_cutoff,0.013157894736842105,,,,,
+M1,cooks_flagged_count,9.0,,,,,
+M1,vif,1.0,total_crime_rate,,,,
+M1,flagged_cooks_distance,0.015407989824246552,,7.0,LINCOLN PARK,2025.0,148.0
+M1,flagged_cooks_distance,0.013659687231058992,,8.0,NEAR NORTH SIDE,2022.0,22.0
+M1,flagged_cooks_distance,0.020561663203770793,,8.0,NEAR NORTH SIDE,2023.0,12.0
+M1,flagged_cooks_distance,0.014992969205683677,,8.0,NEAR NORTH SIDE,2025.0,26.0
+M1,flagged_cooks_distance,0.013201293288688527,,37.0,FULLER PARK,2022.0,6.0
+M1,flagged_cooks_distance,0.014821985780355092,,37.0,FULLER PARK,2023.0,6.0
+M1,flagged_cooks_distance,0.033254978777783016,,37.0,FULLER PARK,2024.0,7.0
+M1,flagged_cooks_distance,0.03268842585566497,,37.0,FULLER PARK,2025.0,9.0
+M1,flagged_cooks_distance,0.02013428384019978,,54.0,RIVERDALE,2022.0,15.0
+M2,r_squared,0.46571252941794894,,,,,
+M2,adjusted_r_squared,0.4621624465569386,,,,,
+M2,residual_rmse_log_price,0.5566804848389219,,,,,
+M2,koenker_bp_lm,26.851346149176024,,,,,
+M2,koenker_bp_p_screening,1.4767407794543904e-06,,,,,
+M2,max_abs_studentized_internal_residual,4.193429013518702,,,,,
+M2,cooks_4_over_n_cutoff,0.013157894736842105,,,,,
+M2,cooks_flagged_count,18.0,,,,,
+M2,vif,2.4600470099462632,violent_crime_rate,,,,
+M2,vif,2.4600470099462632,property_crime_rate,,,,
+M2,flagged_cooks_distance,0.013316250569749421,,5.0,NORTH CENTER,2025.0,161.0
+M2,flagged_cooks_distance,0.01548029465886145,,7.0,LINCOLN PARK,2025.0,148.0
+M2,flagged_cooks_distance,0.025130994312883497,,8.0,NEAR NORTH SIDE,2022.0,22.0
+M2,flagged_cooks_distance,0.04532633169766989,,8.0,NEAR NORTH SIDE,2023.0,12.0
+M2,flagged_cooks_distance,0.014836891069364764,,8.0,NEAR NORTH SIDE,2024.0,17.0
+M2,flagged_cooks_distance,0.028906261685832352,,8.0,NEAR NORTH SIDE,2025.0,26.0
+M2,flagged_cooks_distance,0.02401629092235434,,26.0,WEST GARFIELD PARK,2022.0,28.0
+M2,flagged_cooks_distance,0.02336506380549622,,26.0,WEST GARFIELD PARK,2024.0,22.0
+M2,flagged_cooks_distance,0.05024341887246291,,26.0,WEST GARFIELD PARK,2025.0,18.0
+M2,flagged_cooks_distance,0.05576765027869395,,29.0,NORTH LAWNDALE,2024.0,53.0
+M2,flagged_cooks_distance,0.019835758684402644,,37.0,FULLER PARK,2022.0,6.0
+M2,flagged_cooks_distance,0.7145710501536858,,37.0,FULLER PARK,2024.0,7.0
+M2,flagged_cooks_distance,0.13420425574836545,,37.0,FULLER PARK,2025.0,9.0
+M2,flagged_cooks_distance,0.024861642131531504,,50.0,PULLMAN,2024.0,50.0
+M2,flagged_cooks_distance,0.018247837387185457,,50.0,PULLMAN,2025.0,40.0
+M2,flagged_cooks_distance,0.01470970561779868,,54.0,RIVERDALE,2022.0,15.0
+M2,flagged_cooks_distance,0.024735270034678652,,76.0,OHARE,2022.0,34.0
+M2,flagged_cooks_distance,0.023485665902586786,,76.0,OHARE,2023.0,20.0
+M3,r_squared,0.6443919731370296,,,,,
+M3,adjusted_r_squared,0.6359823238531079,,,,,
+M3,residual_rmse_log_price,0.4541551879400853,,,,,
+M3,koenker_bp_lm,52.23105269661656,,,,,
+M3,koenker_bp_p_screening,5.2572583732553044e-09,,,,,
+M3,max_abs_studentized_internal_residual,3.1531060922284273,,,,,
+M3,cooks_4_over_n_cutoff,0.013157894736842105,,,,,
+M3,cooks_flagged_count,18.0,,,,,
+M3,vif,1.5337029359802754,C(year)[T.2023],,,,
+M3,vif,1.5722944081183452,C(year)[T.2024],,,,
+M3,vif,1.5841707362847686,C(year)[T.2025],,,,
+M3,vif,5.7163079710001625,violent_crime_rate,,,,
+M3,vif,2.5492963468610745,property_crime_rate,,,,
+M3,vif,4.61120722551359,log_income,,,,
+M3,vif,5.173633507936163,unemployment_rate,,,,
+M3,flagged_cooks_distance,0.016980724502556544,,5.0,NORTH CENTER,2025.0,161.0
+M3,flagged_cooks_distance,0.014602433404546774,,7.0,LINCOLN PARK,2025.0,148.0
+M3,flagged_cooks_distance,0.02445350745103333,,8.0,NEAR NORTH SIDE,2023.0,12.0
+M3,flagged_cooks_distance,0.036587810669529514,,26.0,WEST GARFIELD PARK,2025.0,18.0
+M3,flagged_cooks_distance,0.0263986400976527,,28.0,NEAR WEST SIDE,2025.0,20.0
+M3,flagged_cooks_distance,0.038007278569468436,,36.0,OAKLAND,2022.0,5.0
+M3,flagged_cooks_distance,0.07569140403725118,,36.0,OAKLAND,2023.0,4.0
+M3,flagged_cooks_distance,0.03897573660990657,,36.0,OAKLAND,2024.0,3.0
+M3,flagged_cooks_distance,0.02496640565573449,,36.0,OAKLAND,2025.0,3.0
+M3,flagged_cooks_distance,0.02778202983054582,,37.0,FULLER PARK,2022.0,6.0
+M3,flagged_cooks_distance,0.201781130165742,,37.0,FULLER PARK,2024.0,7.0
+M3,flagged_cooks_distance,0.015649360974111928,,37.0,FULLER PARK,2025.0,9.0
+M3,flagged_cooks_distance,0.018415126606667834,,41.0,HYDE PARK,2022.0,8.0
+M3,flagged_cooks_distance,0.017953649487263725,,50.0,PULLMAN,2024.0,50.0
+M3,flagged_cooks_distance,0.013698957457734645,,50.0,PULLMAN,2025.0,40.0
+M3,flagged_cooks_distance,0.01612335976852625,,54.0,RIVERDALE,2025.0,10.0
+M3,flagged_cooks_distance,0.02420426552810497,,76.0,OHARE,2022.0,34.0
+M3,flagged_cooks_distance,0.013170557374133501,,76.0,OHARE,2023.0,20.0

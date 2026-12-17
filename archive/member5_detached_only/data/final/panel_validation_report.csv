@@ -1,0 +1,27 @@
+check_id,category,check,observed,expected,status,note
+V01,structure,panel row count = 77 x 4,308,308,PASS,
+V02,structure,"duplicate (community_area, year) keys",0,0,PASS,
+V03,structure,community_area 1..77 present in every year,True,True,PASS,
+V04,crime,crime rows with a matched M1 record,308,308,PASS,
+V05,crime,max |violent+property+other - total_crime|,0,0,PASS,M1 category totals reconcile
+V06,housing,housing rows with a matched M2 record,308,308,PASS,
+V07,housing,"no-sale community-years (LOOP 32, 4 years)",4,4,PASS,
+V08,housing,empty median_sale_price (must equal no_sales_flag),4,4,PASS,no-sale rows keep NA; prices are NEVER filled with 0
+V09,housing,count of zero-valued median_sale_price,0,0,PASS,
+V10,housing,low-sales community-years (M2 flag),26,>=0,WARN,M4/M5 robustness: consider excluding these rows from regression
+V11,housing,pooled 2022-2025 sales_count vs sum of annual sales_count,0 mismatches,0 mismatches,PASS,attached pooled file reconciles to the annual panel input
+V12,socioeconomic,rows with matched CMAP socioeconomic record,308,308,PASS,
+V13,socioeconomic,population and population_2020 > 0,True,True,PASS,
+V14,socioeconomic,"unemployment_rate within [0, 100)",True,True,PASS,denominator = IN_LBFRC (16+ in labour force)
+V15,socioeconomic,max |EMP + UNEMP - IN_LBFRC| (persons),137,0 (exact identity),WARN,"CMAP fields are rounded/independent estimates; IN_LBFRC is used as the denominator per the task brief, so unemployment_rate is an approximation"
+V16,rates,crime rates finite and non-negative,True,True,PASS,
+V17,rates,"total_crime_rate min / max (per 1,000)",20.96 / 317.21,plausible range,PASS,extremes should be inspected before modelling (small-population areas)
+V18,rates,median_sale_price min / max (USD),"50,000 / 2,970,000","positive, plausible",PASS,
+V19,geometry,official GeoJSON community areas,77,77,PASS,"City of Chicago Data Portal dataset igwz-8jzy, EPSG:4326"
+V20,geometry,GeoJSON area numbers == panel community_area set,True,True,PASS,
+M01,missing_material,official CMAP Data Dictionary supplied,NO,YES,WARN,PDF lists it as 待下载. Field definitions & ACS vintage were verified from CMAP Data Hub metadata and the June 2026 snapshot; obtain the dictionary for final sign-off.
+M02,missing_material,M2 official housing_community_year.csv supplied,NO,YES,WARN,"Attached housing_community_medians_2022_2025.csv is a 77-row POOLED 2022-2025 file, not annual. Panel uses data/clean/年度各社区房价表.csv (308 rows), copied to housing_community_year.csv. Ask M2 to confirm/rename the official hand-off."
+M03,missing_material,Community_Areas.geojson available for spatial analysis,"YES (77 areas, downloaded)",YES,PASS,Not present in the original hand-off. M3 downloaded the official boundary from data.cityofchicago.org (igwz-8jzy); record this download in README/source log.
+M04,methodology,ACS 5-year vintages overlap across panel years,YES,N/A,WARN,2016-2020 / 2017-2021 / 2018-2022 / 2019-2023 share 4 of 5 years. Socioeconomic changes across year are NOT annual observations; use a single vintage or the fixed 2020 population denominator (total_crime_rate_2020pop) for robustness.
+M05,methodology,community name aliases handled by numeric GEOID,2 aliases,0 unresolved,PASS,LOOP vs THE LOOP; OHARE vs O'HARE — joined on community_area
+M06,handoff,panel version published for M4 / M5,v1.0,single version,PASS,M4/M5 must NOT rebuild a different panel

@@ -1,0 +1,5 @@
+year,eligible_county_deeds,current_pin_matched,current_pin_match_rate,current_unmatched_pin,current_outside_chicago,current_city_area_missing,current_unknown_location,current_chicago_area,historical_chicago_recovered,final_outside_chicago,final_unresolved,chicago_sales,community_areas_with_sales,current_municipality_conflicts
+2022,64349,63320,0.984009,1029,34640,0,0,28680,325,35344,0,29005,77,0
+2023,50904,50524,0.992535,380,27852,0,0,22672,261,27971,0,22933,77,0
+2024,49256,49132,0.997483,124,26746,1,1,22384,62,26809,1,22446,77,0
+2025,50127,50023,0.997925,104,27415,0,0,22608,60,27459,0,22668,77,1

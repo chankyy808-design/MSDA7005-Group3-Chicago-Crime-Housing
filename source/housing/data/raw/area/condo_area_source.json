@@ -1,0 +1,51 @@
+{
+  "dataset": "https://datacatalog.cookcountyil.gov/d/3r7i-mrz4",
+  "download_date": "2026-11-25",
+  "fields": [
+    "year",
+    "pin",
+    "class",
+    "card",
+    "char_unit_sf",
+    "is_parking_space",
+    "is_common_area",
+    "cdu",
+    "tieback_proration_rate",
+    "char_building_sf",
+    "char_building_pins",
+    "char_building_non_units",
+    "row_id"
+  ],
+  "population": "Retain all county condominium characteristic records for (tax year, PIN) pairs appearing in any Cook County Sale with class 299/399 and sale_date from 2022 through 2025, before any other sale filters. Preserve conflicting/duplicate rows as source, without imputation.",
+  "sale_source": "Assessor_-_Parcel_Sales_20261125.csv",
+  "queries": [
+    {
+      "tax_year": 2022,
+      "county_raw_rows": 459126,
+      "url": "https://datacatalog.cookcountyil.gov/resource/3r7i-mrz4.csv?%24select=year%2Cpin%2Cclass%2Ccard%2Cchar_unit_sf%2Cis_parking_space%2Cis_common_area%2Ccdu%2Ctieback_proration_rate%2Cchar_building_sf%2Cchar_building_pins%2Cchar_building_non_units%2Crow_id&%24where=year+%3D+2022&%24limit=1000000"
+    },
+    {
+      "tax_year": 2023,
+      "county_raw_rows": 457640,
+      "url": "https://datacatalog.cookcountyil.gov/resource/3r7i-mrz4.csv?%24select=year%2Cpin%2Cclass%2Ccard%2Cchar_unit_sf%2Cis_parking_space%2Cis_common_area%2Ccdu%2Ctieback_proration_rate%2Cchar_building_sf%2Cchar_building_pins%2Cchar_building_non_units%2Crow_id&%24where=year+%3D+2023&%24limit=1000000"
+    },
+    {
+      "tax_year": 2024,
+      "county_raw_rows": 457304,
+      "url": "https://datacatalog.cookcountyil.gov/resource/3r7i-mrz4.csv?%24select=year%2Cpin%2Cclass%2Ccard%2Cchar_unit_sf%2Cis_parking_space%2Cis_common_area%2Ccdu%2Ctieback_proration_rate%2Cchar_building_sf%2Cchar_building_pins%2Cchar_building_non_units%2Crow_id&%24where=year+%3D+2024&%24limit=1000000"
+    },
+    {
+      "tax_year": 2025,
+      "county_raw_rows": 457158,
+      "url": "https://datacatalog.cookcountyil.gov/resource/3r7i-mrz4.csv?%24select=year%2Cpin%2Cclass%2Ccard%2Cchar_unit_sf%2Cis_parking_space%2Cis_common_area%2Ccdu%2Ctieback_proration_rate%2Cchar_building_sf%2Cchar_building_pins%2Cchar_building_non_units%2Crow_id&%24where=year+%3D+2025&%24limit=1000000"
+    }
+  ],
+  "requested_pin_years": 115209,
+  "matched_pin_years": 115204,
+  "flag_semantics": {
+    "is_parking_space": "Parking/garage space or storage unit indicator",
+    "is_common_area": "Building common area indicator",
+    "char_unit_sf": "Condominium unit square feet, compiled from listings and other sources",
+    "cdu": "Condition, Desirability, and Utility code, not well maintained"
+  }
+}

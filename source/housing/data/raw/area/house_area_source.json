@@ -1,0 +1,35 @@
+{
+  "dataset": "https://datacatalog.cookcountyil.gov/d/x54s-btds",
+  "dictionary": "https://datacatalog.cookcountyil.gov/api/views/x54s-btds/columns.json",
+  "api": "https://datacatalog.cookcountyil.gov/resource/x54s-btds.csv",
+  "source_rows_updated_at_utc_when_first_acquired": "2026-11-15T16:37:18Z",
+  "archived_extract_last_written_utc": "2026-11-25T08:09:58.451490+00:00",
+  "source_archive": "house_improvements_91de8041c84a.csv.gz",
+  "source_sha256": "edb32615a196162fa48531466967b774fac704de6fc6f38a5bf0293fdbdf8d31",
+  "request_keyset_sha256": "91de8041c84ab9350070df930e34f02fed5f59fe2509a8fb919bd6a74380fb55",
+  "requested_pin_years": 38951,
+  "official_rows_returned": 39158,
+  "requested_fields": [
+    "pin",
+    "year",
+    "card",
+    "class",
+    "char_bldg_sf",
+    "pin_is_multicard",
+    "pin_num_cards",
+    "tieback_key_pin",
+    "tieback_proration_rate",
+    "card_proration_rate",
+    "char_use"
+  ],
+  "area_measure": "char_bldg_sf = exterior-measured building area (square feet)",
+  "coverage": "Sale-year tax records for detached-sale PINs in the supplied transaction list. The file house_area_pin_year.csv also includes negative lookups.",
+  "area_eligibility": "Keep one complete Single-Family card in a detached class, unprorated across parcels, with positive finite building square feet. All candidate sales retained in counts; only eligible areas used for unit-price analytics.",
+  "status_counts": {
+    "matched": 38698,
+    "split_or_unknown_pin_proration": 39,
+    "multiple_buildings": 167,
+    "area_class_or_use_disagrees": 45,
+    "missing_or_nonpositive_sqft": 2
+  }
+}

@@ -1,0 +1,35 @@
+variable,definition,unit,source
+community_area,"Chicago community area code, integer 1-77 (CMAP GEOID)",id,CMAP CCA / M1 / M2
+community_name,Canonical uppercase community area name from M1/M2,text,M1/M2
+year,Panel year 2022-2025,year,M3 skeleton
+median_sale_price,Median nominal sale price of qualifying detached houses and residential condos,USD,M2 final combined table
+mean_sale_price,Mean nominal sale price of qualifying detached houses and residential condos,USD,M2 final combined table
+sales_count,Number of qualifying detached and condominium sale deeds,count,M2 final combined table
+detached_sales_count,Qualifying detached-house transactions,count,M2
+condo_sales_count,Qualifying condominium transactions,count,M2
+accessory_bundle_count,Qualifying transactions including verified accessory parcels,count,M2
+mean_price_per_sqm,Arithmetic mean of usable transaction-level unit prices,USD/m²,M2
+price_per_sqm_count,Sales with valid floor area and unit price,count,M2
+area_coverage_rate,Valid unit-price count divided by sales count,proportion,M2
+low_sales_flag,True if M2 flagged the community-year as low transaction volume,boolean,M2
+no_sales_flag,True if zero qualifying sales; all false in final panel,boolean,M2 final combined table
+total_crime,"Valid reported crimes, all types",count,M1 crime_community_year.csv
+violent_crime,Violent crime count (M1 classification dictionary),count,M1
+property_crime,Property crime count,count,M1
+other_crime,Other crime count,count,M1
+cmap_release_year,CMAP Community Data Snapshot release year,year,CMAP CCA files
+acs_reference_period,ACS 5-year estimate period behind that release,period,CMAP metadata
+population,"Total population (TOT_POP), ACS 5-year estimate",persons,CMAP CCA
+population_2020,2020 Decennial Census population (F2020_POP),persons,CMAP CCA
+in_labor_force,Population 16+ in the labour force (IN_LBFRC),persons,CMAP CCA
+employed,Employed persons 16+ (EMP),persons,CMAP CCA
+unemployed,Unemployed persons 16+ (UNEMP),persons,CMAP CCA
+median_household_income,Median household income (MEDINC),USD,CMAP CCA
+median_home_value,Median home value (MED_HV),USD,CMAP CCA
+unemployment_rate,UNEMP / IN_LBFRC x 100,%,M3 derived
+total_crime_rate,total_crime / population x 1000,"per 1,000 residents",M3 derived
+violent_crime_rate,violent_crime / population x 1000,"per 1,000 residents",M3 derived
+property_crime_rate,property_crime / population x 1000,"per 1,000 residents",M3 derived
+other_crime_rate,other_crime / population x 1000,"per 1,000 residents",M3 derived
+log_price,Natural logarithm of the combined housing median sale price,log USD,Derived
+log_income,Natural logarithm of CMAP median household income,log USD,Derived
